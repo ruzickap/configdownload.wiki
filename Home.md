@@ -53,7 +53,7 @@ or you can use compile it yourselves:
    wget http://search.cpan.org/CPAN/authors/id/J/JD/JDLEE/Net-FTP-Recursive-2.04.tar.gz -O - | tar -xvzf - -C $DESTINATION_DIRECTORY/sources
    wget http://search.cpan.org/CPAN/authors/id/R/RH/RHOOPER/HTTP-Lite-2.1.6.tar.gz -O - | tar -xvzf - -C $DESTINATION_DIRECTORY/sources     
    for DIR in $DESTINATION_DIRECTORY/sources/*; do cd $DIR && perl Makefile.PL PREFIX=$DESTINATION_DIRECTORY`perl -MConfig -e 'print $Config{"siteprefix"}'` && make && make install && cd ..; done                                                                                                                       
-   wget http://configdownload.googlecode.com/svn/trunk/config_download.pl --directory-prefix=$DESTINATION_DIRECTORY && chmod a+x $DESTINATION_DIRECTORY/config_download.pl
+   wget https://raw.githubusercontent.com/ruzickap/configdownload/master/config_download.pl --directory-prefix=$DESTINATION_DIRECTORY && chmod a+x $DESTINATION_DIRECTORY/config_download.pl
 ```
 
 ## Download
@@ -62,10 +62,10 @@ You can download the lastest version here:
 
 http://code.google.com/p/configdownload/downloads/list
 
-You can also use most actual SVN version:
+You can also use most actual GIT version:
 
 ```
-svn checkout http://configdownload.googlecode.com/svn/trunk/ configdownload-read-only
+git clone https://github.com/ruzickap/configdownload.git
 ```
 
 (Don't forget to download/install required Perl modules otherwise the script will not work)
