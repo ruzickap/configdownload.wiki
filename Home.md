@@ -84,9 +84,10 @@ config_download.pl [--debug] [--destination=/my_path/] <CONFIG_FILE.XML>
 
 Options:
 
-|    -d, --[no]debug         |             enable debug mode, output from commands will be displayed|
-|:---------------------------|:---------------------------------------------------------------------|
-|    --destination=directory |   save all files to specified directory                              |
+| Options                    | Description                                               |
+|:---------------------------|:----------------------------------------------------------|
+|    -d, --[no]debug         | enable debug mode, output from commands will be displayed |
+|    --destination=directory | save all files to specified directory                     |
 
 
 ## Description of Configuration XML file
@@ -215,8 +216,9 @@ needs to be displayed.
 
   * Possible Host Section Values
 
-|host (mandatory) | IP or hostname of device you are connecting to|
+| Value           | Description                                   |
 |:----------------|:----------------------------------------------|
+|host (mandatory) | IP or hostname of device you are connecting to|
 |port             | port (default: 23)                            |
 |username         | login name                                    |
 |password         | password for login                            |
@@ -257,8 +259,9 @@ host you can specify "default" connection details described in telnet section
 (host, port, username, password, timeout, prompt, output\_file, login\_timeout)
 and few more:
 
-|enable\_password  | password used for switching to enable mode|
+| Value            | Description                               |
 |:-----------------|:------------------------------------------|
+|enable\_password  | password used for switching to enable mode|
 |login\_prompt     | defines how should look prompt after successful login|
 |                  |  by default it is cisco standard prompt: (`?m:^\s*[\w.-]+\s?(?:\(config[^\)]*\))?\s?[\$#>]\s?(?:\(enable\))?\s*$`)|
 |prompt            | by default it is cisco standard prompt    |
@@ -285,8 +288,9 @@ SSH Example:
 Like in previous example, you have to specify host, port, username and
 password. You can also set few extra parameters:
 
-|login\_prompt     | shows how the login prompt should look like in regular|
+| Parameter        | Description                                           |
 |:-----------------|:------------------------------------------------------|
+|login\_prompt     | shows how the login prompt should look like in regular|
 |                  |  expression after successful login (by default: `.*`) |
 |output\_file      | defines output log where the whole interaction is stored|
 |                  |  (default it is hostname-ip.log)                      |
@@ -314,8 +318,9 @@ HTTP file get method can download defined file from HTTP server.
 
 You can specify:
 
-|get\_file         | specify file which should be downloaded from the server|
+| Options          | Description                                            |
 |:-----------------|:-------------------------------------------------------|
+|get\_file         | specify file which should be downloaded from the server|
 |host              | IP/hostname of the server                              |
 |output\_file      | destination file where the downloaded file should be stored|
 |port              | service port (80 by default)                           |
@@ -335,10 +340,11 @@ this method.
 </configuration>
 ```
 
-|host             | the ip/hostname of the FTP server|
+| Options         | Description                      |
 |:----------------|:---------------------------------|
+|host             | the ip/hostname of the FTP server|
 |local\_directory  | local directory where the data will be stored (default: "`.`")|
-|                 |  [directory is created if does not exist](the.md)|
+|                 |  (directory is created if does not exist)|
 |password         | password (default: `<empty>`)    |
 |remote\_directory | remote directory on the FTP server (default: "`.`")|
 |username         | login (default: anonymous)       |
@@ -347,9 +353,11 @@ this method.
 
 # Example XML file and screenshots
 
-Example XML Config file can be found [here](SampleXMLfile.md).
+Example XML Config file can be found here: https://github.com/ruzickap/configdownload/blob/master/samples/config-sample.xml
 
-[Screenshots](Screenshots.md)
+Screenshots: https://github.com/ruzickap/configdownload/wiki/Screenshots
+
+
 
 # Author, version, license information
 
