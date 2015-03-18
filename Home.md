@@ -60,7 +60,7 @@ or you can use compile it yourselves:
 
 You can download the lastest version here:
 
-http://code.google.com/p/configdownload/downloads/list
+https://github.com/ruzickap/configdownload
 
 You can also use most actual GIT version:
 
